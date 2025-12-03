@@ -1,0 +1,12 @@
+[project]
+name = "reward-hacking"
+version = "0.1.0"
+description = "Utilities for working with the MALT reward hacking examples"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "datasets>=4.4.1",
+]
+
+[tool.uv]
+package = false
